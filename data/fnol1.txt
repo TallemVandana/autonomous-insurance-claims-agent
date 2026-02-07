@@ -1,0 +1,19 @@
+Policy Number: POL12345
+Policyholder Name: Ravi Kumar
+Policy Effective Dates: 01-01-2024 to 31-12-2024
+
+Incident Date: 15-01-2025
+Incident Time: 10:30 AM
+Location: Bangalore
+Description: Minor car accident, no injuries.
+
+Claimant: Ravi Kumar
+Contact: 9876543210
+
+Asset Type: Car
+Asset ID: KA01AB1234
+Estimated Damage: 20000
+
+Claim Type: Vehicle
+Attachments: Photos
+Initial Estimate: 18000
